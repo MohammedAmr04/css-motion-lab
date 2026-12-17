@@ -3,12 +3,17 @@ import { motion } from "motion/react";
 export default function App() {
   return (
     <motion.div
-      initial={{ y: 200, scale: 0.8, opacity: 0 }}
-      animate={{ y: 0, scale: 1, opacity: 1 }}
+      initial={{ y: 0, scale: 1, opacity: 1 }}
+      animate={{ y: 30, scale: 1, opacity: 1 }}
       transition={{
-        type: "tween",
-        duration: 2,
-        ease:"linear"
+        // type: "spring",
+        // stiffness: 150,
+        // damping: 0,
+        // mass: 1,
+        duration:1.5,
+        repeat: Infinity,
+        repeatType: "reverse",
+        ease:"easeInOut"
       }}
       style={{
         width: 100,
